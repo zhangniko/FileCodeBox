@@ -45,7 +45,7 @@ docker run -d --restart unless-stopped \
   --log-opt max-size=10m \
   --log-opt max-file=3 \
   --name filecodebox \
-  lanol/filecodebox:2.12.0 # x-release-please-version
+  lanol/filecodebox:2.13.0 # x-release-please-version
 ```
 
 打开 [localhost:12345](http://localhost:12345) 完成初始化。在默认设置下，访客无需注册即可寄件。试着粘贴一段文字寄出，再用另一台设备访问同一站点，输入取件码。
